@@ -1,0 +1,26 @@
+flask==3.0.0
+flask-cors==4.0.0
+
+groq==0.4.1
+
+gtts==2.5.0
+
+# Article scraping
+newspaper3k==0.2.8
+beautifulsoup4==4.12.2
+lxml==4.9.3
+requests==2.31.0
+tldextract==5.0.1
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Database
+sqlalchemy==2.0.23
+
+# Parsing Support (Newspaper3k dependencies)
+feedparser==6.0.10
+nltk==3.9.1
+
+# Networking fixes
+httpx==0.27.2
